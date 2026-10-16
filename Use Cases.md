@@ -1,4 +1,3 @@
-Use Cases:
 Tasneem:
 Students log in through the university SSO, the system then authenticates their login information. It will then return a secure token and grnt them access without havang the app store any passwords
 Staff are able to mark item sold out or edit prices. The menu will then update instantly on the student’s end
