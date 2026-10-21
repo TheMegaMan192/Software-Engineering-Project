@@ -16,3 +16,8 @@ Students can view the dining hall menu online before arriving, allowing them to 
 Students can select a preferred pickup time when placing an online order. The system will use this time to help schedule food preparation and inform dining hall staff when the order is expected to be picked up. Students can check their order status online to see whether it is being prepared or ready for pickup, helping reduce wait times and avoid long lines.
 Dining hall staff can view and manage incoming online orders through a centralized interface. Each order will display its items, order number, requested pickup time, and current status. Staff can update order statuses as they prepare orders, helping them stay organized, coordinate preparation, and reduce mistakes.
 
+Enrico:
+I want to customize my order(size, toppings, special instructions).
+I want to review and edit the items in my cart before checkout, so that I can fix mistakes or change my mind before paying.
+I want to select a specific pickup time for my order, so that I don’t have to wait in line.
+
