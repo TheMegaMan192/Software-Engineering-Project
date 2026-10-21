@@ -3,3 +3,23 @@ Enrico:
 As a user, I want to customize my order by selecting the size, toppings, and special instructions, so that I can get my food prepared the way I prefer. 
 As a user, I want to review, edit, or remove items in my cart before checkout, so that I can correct mistakes or change my mind before paying. 
 As a user, I want to select an available pickup time for my order, so that I can plan when to collect my food and minimize my wait. 
+
+Acceptance Criteria:
+Story 1
+The user can select an available size.
+The user can add or remove toppings.
+The user can enter special instructions.
+The order summary displays the selected customizations before adding the item to the cart.
+Story 2
+The user can view all items in the cart, including their customizations and prices.
+The user can change item quantities.
+The user can edit an item's size, toppings, and special instructions.
+The user can remove items from the cart.
+The cart total updates automatically when changes are made.
+Story 3
+The user can view available pickup times.
+The user can select a pickup time before placing the order.
+Unavailable time slots cannot be selected.
+The selected pickup time appears in the order confirmation.
+The system notifies the user if the selected time becomes unavailable.
+
