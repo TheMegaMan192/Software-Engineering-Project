@@ -13,3 +13,8 @@ Luigi:
 Students can cancel an order at any time before the restaurant begins preparing it. Once preparation has started, the system will no longer allow the student to cancel the order.
 Students can report problems with their orders, such as missing items or items they never received. The system will associate each report with the corresponding order and make it available to authorized restaurant staff for review and resolution.
 Students can filter menu items by categories such as breakfast, lunch, dinner, and vegetarian options. The menu will update to display only items that match the selected category, making it easier for students to find what they want.
+
+Enrico:
+Students customize a selected menu item (add-ons, size, special request), add it to cart, and place an order.
+Students view the digital menu for a specific dining location to see available items, prices, and descriptions.
+Mark menu items as available/unavailable (when items sell out).
