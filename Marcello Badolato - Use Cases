@@ -1,0 +1,7 @@
+Marcello Badolato - Use Cases
+
+#Use Cases
+
+- A student selects an available pickup time while placing an order. The selected time appears in the order confirmation.
+- A student views an order's current status: ordered, getting it ready, or ready for pickup.
+- After placing an order, a student views a receipt showing the items ordered, pickup time, and dining location.
